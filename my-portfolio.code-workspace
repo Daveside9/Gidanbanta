@@ -1,0 +1,31 @@
+{
+	"folders": [
+		{
+			"path": "../my-portfolio"
+		},
+		{
+			"path": "../bibleAI/MybibleAI"
+		},
+		{
+			"path": "../valentine"
+		},
+		{
+			"path": "../my-weather-forecast"
+		},
+		{
+			"path": "../windows10 32bit"
+		},
+		{
+			"path": "../PairNest"
+		},
+		{
+			"path": "../elite-portfolio"
+		},
+		{
+			"path": "../EventNest"
+		}
+	],
+	"settings": {
+		"html.autoClosingTags": false
+	}
+}
